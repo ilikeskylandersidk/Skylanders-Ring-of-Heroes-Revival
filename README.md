@@ -8,7 +8,7 @@ A fan preservation project that brings **Skylanders: Ring of Heroes** back onlin
 
 ## What this is
 
-This is an independent, non-commercial effort to **revive the backend** of a shut-down game so it can be experienced again, for preservation and for learning.
+This is an independent, non-commercial effort to **revive the backend** of a shut-down game so it can be experienced again, for preservation and for learning. You can learn how the revival was done [here](SETUP.md).
 
 ## Current state
 
