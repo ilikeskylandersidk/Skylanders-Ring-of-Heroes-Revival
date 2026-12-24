@@ -1,12 +1,12 @@
 # Setup guide: use your own game files
 
-> **Draft.** You can't follow this all the way yet, because the server code and the tool that prepares your files are not published. It describes the setup that works on our one test phone. Nobody has tried it from scratch.
+> **Draft.** You can't follow this all the way yet, because the server code and the tool that prepares your files are not published. It describes the setup that works on my one test phone. Nobody has tried it from scratch.
 
 You don't need a cracked or modified app. The game stays exactly as it was installed. What changes is where it connects: to a server on your own PC instead of the official servers, which are gone.
 
 ## Before you start
 
-- **Don't use Android 13 or newer.** Our test phone came with Android 13, and the game crashed constantly. It works on the same phone with Android 11. We haven't tested Android 12, so don't count on it.
+- **Don't use Android 13 or newer.** My test phone came with Android 13, and the game crashed constantly. It works on the same phone with Android 11. I haven't tested Android 12, so don't count on it.
 - **Rooting usually wipes the phone.** It can also stop banking and payment apps from working. Use a spare phone and back it up first.
 - **While you play, the phone has no other internet.** Only the game's addresses work, and they go to your PC.
 - **Only use this at home.** Don't open the server's ports to the internet.
@@ -19,14 +19,14 @@ You don't need a cracked or modified app. The game stays exactly as it was insta
 - Google's Android platform tools (`adb`).
 - [gnirehtet](https://github.com/Genymobile/gnirehtet), which sends the phone's connection through the PC over USB.
 - OpenSSL (included with Git for Windows).
-- **Your own copy of the game, version 2.0.12, and its downloaded data.** We don't provide these, link to them or help find them.
+- **Your own copy of the game, version 2.0.12, and its downloaded data.** I don't provide these, link to them or help find them.
 
 ## 1. Prepare the phone
 
 1. Unlock the bootloader and root the phone with [Magisk](https://github.com/topjohnwu/Magisk), following the instructions for your exact model.
 2. Turn on USB debugging and check that `adb devices` lists the phone.
 3. Install your copy of the game.
-4. The game closes itself if it can see that the phone is rooted. Our test phone hides root from this one app, using Magisk's DenyList together with the Shamiko module.
+4. The game closes itself if it can see that the phone is rooted. My test phone hides root from this one app, using Magisk's DenyList together with the Shamiko module.
 
 ## 2. Collect your game data
 
