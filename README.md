@@ -10,14 +10,6 @@ A fan preservation project that brings **Skylanders: Ring of Heroes** back onlin
 
 This is an independent, non-commercial effort to **revive the backend** of a shut-down game so it can be experienced again, for preservation and for learning.
 
-## What this is NOT
-
-- ❌ It does **not** include the game, its APK, art, audio, data tables, or any other copyrighted files.
-- ❌ It is **not** affiliated with, endorsed by, or associated with Com2uS, Activision, or the Skylanders franchise.
-- ❌ It is **not** a commercial product and earns nothing.
-
-All trademarks, game assets, and intellectual property belong to their respective owners. This repository contains only original documentation written for this project.
-
 ## Current state
 
 - ✅ Client launches past anti-tamper and reaches the title screen
