@@ -26,10 +26,6 @@ All trademarks, game assets, and intellectual property belong to their respectiv
 - ✅ Town / hub, tutorial, and starter Skylanders
 - 🔧 Early-game battles and economy (work in progress)
 
-## Why
-
-Live-service games vanish when their servers go dark — the whole experience disappears with them. This is a small preservation effort so a shut-down game isn't lost entirely, and a study in how these clients and servers fit together.
-
 ---
 
 *Skylanders and Skylanders: Ring of Heroes are trademarks of their respective owners. This fan project is not affiliated with or endorsed by them, and distributes none of their content.*
