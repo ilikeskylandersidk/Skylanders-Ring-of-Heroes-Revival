@@ -6,13 +6,14 @@ You don't need a cracked or modified app. The game stays exactly as it was insta
 
 ## Before you start
 
+- **Don't use Android 13 or newer.** Our test phone came with Android 13, and the game crashed constantly. It works on the same phone with Android 11. We haven't tested Android 12, so don't count on it.
 - **Rooting usually wipes the phone.** It can also stop banking and payment apps from working. Use a spare phone and back it up first.
 - **While you play, the phone has no other internet.** Only the game's addresses work, and they go to your PC.
 - **Only use this at home.** Don't open the server's ports to the internet.
 
 ## What you need
 
-- An ARM64 Android phone with an unlockable bootloader. Tested on Android 11 only. BlueStacks does not work.
+- An ARM64 Android phone with an unlockable bootloader, running **Android 11**. BlueStacks does not work.
 - A Windows PC and a USB data cable.
 - Python 3, with `pip install pycryptodome pillow`.
 - Google's Android platform tools (`adb`).
@@ -80,6 +81,7 @@ To get normal internet back, turn off the gnirehtet VPN on the phone.
 | Can't connect | Are all three PC programs running, and is the VPN on? |
 | Closes right after opening | The game may be detecting root (step 1). |
 | Stuck on the title screen | Is the certificate module on, and does its file name match your code? |
+| Crashes constantly | Is the phone on Android 13 or newer? Use Android 11. |
 | Crashes when entering town | Does the data version match the app version? |
 
 ## Please don't

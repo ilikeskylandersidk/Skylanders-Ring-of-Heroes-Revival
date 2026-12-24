@@ -1,43 +1,35 @@
-# Skylanders: Ring of Heroes Revival
+# Skylanders: Ring of Heroes — Revival
 
-**This project was made by Claude AI and play tested by me.**
+*This project was made by Claude AI and play-tested by me.*
 
-A fan project to make the mobile game *Skylanders: Ring of Heroes* playable again on Android 11, now that its official servers are gone.
+A fan preservation project that brings **Skylanders: Ring of Heroes** back online after its official shutdown.
 
-The game needs a server even to get past the title screen. This project replaces that server with a small one running on a home PC, so the game can start, log in and save again.
+> **Runs on:** a physical **rooted Android device**. It is **not** playable on the BlueStacks emulator (the game's anti-cheat blocks the changes the revival needs).
+
+## What this is
+
+This is an independent, non-commercial effort to **revive the backend** of a shut-down game so it can be experienced again, for preservation and for learning.
+
+## What this is NOT
+
+- ❌ It does **not** include the game, its APK, art, audio, data tables, or any other copyrighted files.
+- ❌ It is **not** affiliated with, endorsed by, or associated with Com2uS, Activision, or the Skylanders franchise.
+- ❌ It is **not** a commercial product and earns nothing.
+
+All trademarks, game assets, and intellectual property belong to their respective owners. This repository contains only original documentation written for this project.
 
 ## Current state
 
-**Early work in progress.** Tested on one phone (Pixel 4a 5G, Android 11, rooted) with game version 2.0.12.
+- ✅ Client launches past anti-tamper and reaches the title screen
+- ✅ Guest login and account data against the revival server
+- ✅ Asset loading and scene rendering
+- ✅ Town / hub, tutorial, and starter Skylanders
+- 🔧 Early-game battles and economy (work in progress)
 
-| Part | State |
-| --- | --- |
-| Title screen and login | Working |
-| Opening movie and story intro | Working |
-| Naming your Portal Master | Working |
-| Town, with starters Spyro, Stealth Elf and Eruptor | Working |
-| Cali's guided tutorial | Starts in town, not yet played to the end |
-| Story battles and rewards | Not tested yet |
-| Summoning, duels, guilds, events, shop | Not working or not tested |
+## Why
 
-## Does it work on BlueStacks?
+Live-service games vanish when their servers go dark — the whole experience disappears with them. This is a small preservation effort so a shut-down game isn't lost entirely, and a study in how these clients and servers fit together.
 
-**No.** The game's built-in anti-cheat blocks the changes this project needs there. Use a real ARM Android phone instead. Other emulators have not been tested.
+---
 
-## How it works
-
-1. The phone is connected to a PC by USB.
-2. The game's server addresses are pointed at the PC instead of the internet.
-3. A Python server on the PC answers the game's requests and saves your progress.
-
-See the [setup guide](SETUP.md) for how to use your own copy of the game.
-
-## What is not here
-
-This repository does **not** contain the game, its APK or OBB, artwork, music, data tables or any other original files, and it does not link to them. Please don't ask for them or post them in issues.
-
-The server code is not published yet.
-
-## Disclaimer
-
-This is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Activision or Com2uS. Skylanders and all related names and characters belong to their respective owners.
+*Skylanders and Skylanders: Ring of Heroes are trademarks of their respective owners. This fan project is not affiliated with or endorsed by them, and distributes none of their content.*
