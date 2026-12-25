@@ -24,4 +24,4 @@ This is an independent, non-commercial effort to **revive the backend** of a shu
 
 ---
 
-*Skylanders and Skylanders: Ring of Heroes are trademarks of their respective owners. This fan project is not affiliated with or endorsed by them, and distributes none of their content.*
+*Skylanders and Skylanders: Ring of Heroes are trademarks of their respective owners. This fan project is not affiliated with or endorsed by them, and distributes none of their game files.*
