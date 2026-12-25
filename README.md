@@ -4,7 +4,7 @@
 
 A fan preservation project that brings **Skylanders: Ring of Heroes** back online after its official shutdown.
 
-[![Gameplay of the first battle](media/gameplay.gif)](media/gameplay.mp4?raw=true)
+[![The start of the game](media/start.gif)](media/gameplay.mp4?raw=true)
 
 *Click the clip to download the full video with sound.*
 
