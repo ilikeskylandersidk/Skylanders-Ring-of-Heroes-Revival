@@ -6,7 +6,7 @@ You don't need a cracked or modified app. The game stays exactly as it was insta
 
 ## Before you start
 
-- **Don't use Android 13 or newer.** My test phone came with Android 13, and the game crashed constantly. It works on the same phone with Android 11. I haven't tested Android 12, so don't count on it.
+- **Don't use Android 13 or newer.** My test phone came with Android 13, and the game crashed constantly. It works on the same phone with Android 11. I haven't tested Android 12, so don't count on it. Turn off automatic system updates so the phone stays on Android 11.
 - **Rooting usually wipes the phone.** It can also stop banking and payment apps from working. Use a spare phone and back it up first.
 - **While you play, the phone has no other internet.** Only the game's addresses work, and they go to your PC.
 - **Only use this at home.** Don't open the server's ports to the internet.
