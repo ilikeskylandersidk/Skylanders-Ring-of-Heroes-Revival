@@ -4,6 +4,10 @@
 
 A fan preservation project that brings **Skylanders: Ring of Heroes** back online after its official shutdown.
 
+[![Gameplay of the first battle](media/gameplay.gif)](media/gameplay.mp4)
+
+*Click the clip for the full video with sound.*
+
 > **Runs on:** a physical **rooted Android device**. It is **not** playable on the BlueStacks emulator (the game's anti-cheat blocks the changes the revival needs).
 
 ## What this is
